@@ -2,3 +2,10 @@
 node_modules/
 .vscode/
 .idea/
+
+# Jekyll local build output + caches (the live site is built by GitHub
+# Pages; these are only produced by a local `jekyll build`/`serve`).
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
